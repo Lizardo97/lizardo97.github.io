@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="Lizardo Del Aguila, desarrollador web y Android en Lima. Proyectos en PHP, Cloudflare y Godot."
+    >
+    <meta name="author" content="Lizardo Manuel Del Aguila Carrasco">
+    <meta name="theme-color" content="#07111f">
+    <link rel="canonical" href="https://lizardo97.github.io/">
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:title" content="Lizardo Del Aguila | Desarrollador web y Android">
+    <meta
+        property="og:description"
+        content="Catálogos, paneles de administración y un juego de naves para Android."
+    >
+    <meta property="og:url" content="https://lizardo97.github.io/">
+    <meta property="og:image" content="https://lizardo97.github.io/assets/images/social-preview.png">
+    <meta property="og:image:alt" content="Ilustración de equipos conectados a una aplicación web">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Lizardo Del Aguila | Desarrollador web y Android</title>
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+            "@type": "Person",
+            "name": "Lizardo Manuel Del Aguila Carrasco",
+            "url": "https://lizardo97.github.io/",
+            "image": "https://lizardo97.github.io/assets/images/profile.webp",
+            "jobTitle": "Desarrollador web y Android",
+            "email": "mailto:lizardomanuel123@gmail.com",
+            "sameAs": [
+                "https://github.com/Lizardo97",
+                "https://www.linkedin.com/in/lizardo-manuel-del-aguila-carrasco-b879123b0/"
+            ],
+            "knowsAbout": [
+                "PHP",
+                "MySQL",
+                "Cloudflare Workers",
+                "TypeScript",
+                "JavaScript",
+                "Kotlin",
+                "Android",
+                "Godot",
+                "Diseño responsivo"
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navegación principal">
+            <a class="brand" href="#inicio">
+                <span class="sr-only">Inicio</span>
+                <span class="brand__mark">LD</span>
+                <span class="brand__copy">
+                    <strong>Lizardo Del Aguila</strong>
+                    <small>Desarrollador web y Android</small>
+                </span>
+            </a>
+
+            <button class="nav__toggle" hidden type="button" aria-controls="nav-menu" aria-expanded="false">
+                <span class="sr-only">Abrir menú</span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#capacidades">Capacidades</a></li>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a class="nav__cta" href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="container hero__grid">
+                <div class="hero__copy">
+                    <p class="hero__intro">
+                        <img src="assets/images/profile.webp" width="480" height="480" alt="">
+                        Hola, soy Lizardo Del Aguila
+                    </p>
+                    <h1 id="hero-title">Desarrollador <span>web y Android</span></h1>
+                    <p class="hero__lead">
+                        Desarrollo catálogos y paneles de gestión con PHP, MySQL y Cloudflare.
+                        También creo juegos para Android con Godot.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="button button--primary" href="#proyectos">
+                            Ver proyectos <span aria-hidden="true">↓</span>
+                        </a>
+                        <a class="button button--secondary" href="assets/docs/cv.pdf" download>
+                            Descargar CV <span aria-hidden="true">PDF</span>
+                        </a>
+                    </div>
+                    <p class="hero__availability">Disponible para puestos junior · Lima, Perú</p>
+                </div>
+                <img
+                    class="hero__art"
+                    src="assets/images/social-preview.png"
+                    width="1200"
+                    height="630"
+                    alt=""
+                    fetchpriority="high"
+                >
+            </div>
+        </section>
+
+        <section class="section projects" id="proyectos" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="section-heading">
+                    <h2 id="projects-title">Proyectos destacados</h2>
+                </header>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-card__media site-cover">
+                            <img
+                                src="assets/images/projects/postres-captura.webp"
+                                width="960"
+                                height="600"
+                                alt="Página de inicio de Postres Jossy"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="project-card__content">
+                            <p class="project-card__type">PHP · MySQL · Cloudflare</p>
+                            <h3>
+                                <a href="projects/postres-jossy/">Postres Jossy</a>
+                            </h3>
+                            <p>
+                                Catálogo de repostería con precios por presentación, pedidos por WhatsApp y un
+                                panel para gestionar productos.
+                            </p>
+                            <p class="project-card__contribution">
+                                Diseñé el catálogo y la API que comparte los datos de cada postre entre la web y
+                                los archivos descargables.
+                            </p>
+                            <span class="text-link" aria-hidden="true">Ver proyecto <span>→</span></span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card__media site-cover">
+                            <img
+                                src="assets/images/projects/henrys-captura.webp"
+                                width="960"
+                                height="600"
+                                alt="Página de inicio de Henrys Proyectos en Melamine"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="project-card__content">
+                            <p class="project-card__type">PHP · MySQL · Google OAuth</p>
+                            <h3>
+                                <a href="projects/henrys-proyectos-en-melamine/">Henrys Proyectos en Melamine</a>
+                            </h3>
+                            <p>
+                                Portafolio de muebles a medida con búsqueda por categoría, fichas de proyectos y
+                                un blog de diseño.
+                            </p>
+                            <p class="project-card__contribution">
+                                Desarrollé el sitio y el panel donde el equipo publica sus trabajos y modera los
+                                comentarios.
+                            </p>
+                            <span class="text-link" aria-hidden="true">Ver proyecto <span>→</span></span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card__media project-card__media--game">
+                            <span class="game-preview">
+                                <img
+                                    src="assets/images/projects/impulso-neon-gameplay.webp"
+                                    width="540"
+                                    height="960"
+                                    alt="Partida de Impulso Neón"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+                                <img
+                                    src="assets/images/projects/impulso-neon-tunnel.webp"
+                                    width="540"
+                                    height="960"
+                                    alt="Fase Túnel Neón"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+                                <img
+                                    src="assets/images/projects/impulso-neon-store.webp"
+                                    width="540"
+                                    height="960"
+                                    alt="Tienda de naves"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+                            </span>
+                        </div>
+                        <div class="project-card__content">
+                            <p class="project-card__type">Android · Godot · GDScript</p>
+                            <h3>
+                                <a href="projects/impulso-neon/">Impulso Neón</a>
+                            </h3>
+                            <p>
+                                Juego espacial en formato vertical con cuatro fases, una tienda de accesorios y
+                                progreso guardado en el teléfono.
+                            </p>
+                            <p class="project-card__contribution">
+                                Programé las mecánicas, la interfaz y los ajustes gráficos para distintos
+                                dispositivos Android.
+                            </p>
+                            <span class="text-link" aria-hidden="true">Ver proyecto <span>→</span></span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/projects/pedidos-captura.webp"
+                                width="960"
+                                height="600"
+                                alt="Página de pedidos de Postres Jossy"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="project-card__content">
+                            <p class="project-card__type">PHP · MySQL · JavaScript</p>
+                            <h3>
+                                <a href="projects/pedidos-jossy/">Pedidos Jossy</a>
+                            </h3>
+                            <p>
+                                Página de cotizaciones para elegir entre tortas, bocaditos y mesas dulces según
+                                la ocasión.
+                            </p>
+                            <p class="project-card__contribution">
+                                Diseñé el recorrido desde la elección del servicio hasta la consulta por
+                                WhatsApp.
+                            </p>
+                            <span class="text-link" aria-hidden="true">Ver proyecto <span>→</span></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="capacidades" aria-labelledby="capabilities-title">
+            <div class="container">
+                <header class="section-heading">
+                    <h2 id="capabilities-title">Cómo trabajo</h2>
+                </header>
+
+                <div class="capability-grid">
+                    <article class="capability-card">
+                        <span aria-hidden="true">01</span>
+                        <h3>Desarrollo web</h3>
+                        <p>
+                            Diseño bases de datos en MySQL y desarrollo aplicaciones en PHP. Para compartir
+                            información entre servicios, uso TypeScript y Cloudflare Workers.
+                        </p>
+                    </article>
+                    <article class="capability-card">
+                        <span aria-hidden="true">02</span>
+                        <h3>Android e interacción</h3>
+                        <p>
+                            Trabajo con Kotlin y Jetpack Compose. En Godot diseño juegos 2D y ajusto
+                            los controles y los gráficos para pantallas táctiles.
+                        </p>
+                    </article>
+                    <article class="capability-card">
+                        <span aria-hidden="true">03</span>
+                        <h3>Calidad y soporte</h3>
+                        <p>
+                            Pruebo los recorridos de usuarios y administradores. Cuando encuentro un fallo,
+                            intento reproducirlo y preparo una prueba que lo detecte si vuelve a aparecer.
+                        </p>
+                    </article>
+                </div>
+
+                <ul class="toolbox" aria-label="Tecnologías y herramientas">
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>Cloudflare Workers</li>
+                    <li>Kotlin</li>
+                    <li>Jetpack Compose</li>
+                    <li>Godot</li>
+                    <li>Git</li>
+                    <li>Composer</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section profile" id="perfil" aria-labelledby="profile-title">
+            <div class="container profile__grid">
+                <div>
+                    <h2 id="profile-title">Sobre mí</h2>
+                </div>
+                <div class="profile__content">
+                    <p>
+                        Cuando hago un catálogo, pienso en dos personas. Una quiere encontrar un producto
+                        desde su teléfono. La otra necesita cambiar un precio o subir una foto mientras
+                        atiende el negocio. Me gusta diseñar y programar ambas partes.
+                    </p>
+                    <dl class="profile__facts">
+                        <div>
+                            <dt>Formación</dt>
+                            <dd>Egresado de Computación e Informática</dd>
+                        </div>
+                        <div>
+                            <dt>Institución</dt>
+                            <dd>Instituto de Educación Superior Tecnológico Público José Pardo</dd>
+                        </div>
+                        <div>
+                            <dt>Periodo</dt>
+                            <dd>2022–2025</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contacto" aria-labelledby="contact-title">
+            <div class="container contact__card">
+                <div>
+                    <h2 id="contact-title">Hablemos</h2>
+                    <p>
+                        Si buscas a alguien para desarrollo web, Android o soporte técnico,
+                        escríbeme y cuéntame sobre tu proyecto.
+                    </p>
+                </div>
+                <div class="contact__actions">
+                    <a class="button button--primary" href="mailto:lizardomanuel123@gmail.com">
+                        lizardomanuel123@gmail.com
+                    </a>
+                    <a
+                        class="text-link"
+                        href="https://www.linkedin.com/in/lizardo-manuel-del-aguila-carrasco-b879123b0/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        LinkedIn <span aria-hidden="true">↗</span>
+                    </a>
+                    <a class="text-link" href="https://github.com/Lizardo97" target="_blank" rel="noopener noreferrer">
+                        GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__content">
+            <p>Lizardo Manuel Del Aguila Carrasco</p>
+            <p>© <span data-current-year>2026</span> Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
